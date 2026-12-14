@@ -106,6 +106,11 @@ See MindPal agents in action with:
 - **Offers:** Seamless workflow automation and AI tool integration with direct access to Pabbly Connect's suite of business management applications (including CRM, email, billing, forms, and more) via MCP. Enables AI assistants to execute workflow actions, add leads, send emails, fetch data, and more, directly from your Pabbly Connect workflows.
 - **Access:** In your Pabbly Connect workflow, use the "Add to MCP server" option for any action, configure your tool, and retrieve your unique MCP Server URL from [Pabbly Connect MCP Settings](https://connect.pabbly.com/v2/app/setting/mcp-server). Use this URL as your endpoint for AI clients (e.g., Claude Desktop, etc). See [setup instructions](https://forum.pabbly.com/threads/pabbly-connect-mcp-server-beta.28381/) for full details.
 
+#### [API.market MCP Gateway](https://api.market/mcp)
+
+- **Offers:** One remote MCP server for the whole API.market catalog: image and video generation, web scraping, flight data, geocoding, finance and other APIs, which the agent finds and calls on demand. Free tiers on most APIs; pay-as-you-go use draws from one wallet
+- **Access:** Add `https://api.market/api/mcp/gateway` as a custom connector (Streamable HTTP) and sign in with OAuth. See [setup docs](https://api.market/mcp)
+
 ### Cloud Platforms
 
 _No entries yet_
